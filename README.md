@@ -1,2 +1,1 @@
-# my-first-project_<260401037>
-"My first GitHub repository"
+# My First Project ## About This is my first GitHub repository created in ICT Lab. ## Student Info - Name: [Muzamil Nawaz] - Program: BSIT - Date: October, 2025 
